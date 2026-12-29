@@ -1,13 +1,7 @@
 name: Daily Bracket Update
 
 on:
-  schedule:
-    # 08:30 UTC ≈ 02:30 CDMX, después de partidos nocturnos.
-    - cron: "30 8 * * *"
-    # 17:30 UTC ≈ 11:30 CDMX, actualización de media jornada.
-    - cron: "30 17 * * *"
-    # 23:30 UTC ≈ 17:30 CDMX, actualización vespertina.
-    - cron: "30 23 * * *"
+  # Sin horario: el torneo terminó. Se puede lanzar a mano desde la pestaña Actions.
   workflow_dispatch:
 
 permissions:
